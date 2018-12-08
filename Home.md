@@ -19,6 +19,4 @@ https://courses.cs.westga.edu/pluginfile.php/86536/mod_assign/intro/Assignment5.
 
 ### Black and White Solid Mosaic:
 
-![](https://imgur.com/9HWkW0I)
-
-![](https://imgur.com/i7ihk24)
+![Transistor BW](https://i.imgur.com/9HWkW0I.jpg)
