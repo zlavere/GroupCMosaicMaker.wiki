@@ -17,6 +17,10 @@ https://courses.cs.westga.edu/pluginfile.php/86536/mod_assign/intro/Assignment5.
 
 //Two images for each type
 
+### Color Solid Mosaic:
+
+![transistor color block 20](https://i.imgur.com/VoKX14T.jpg)
+
 ### Black and White Solid Mosaic:
 
 ![Transistor BW](https://i.imgur.com/9HWkW0I.jpg)
