@@ -19,10 +19,16 @@ https://courses.cs.westga.edu/pluginfile.php/86536/mod_assign/intro/Assignment5.
 
 ### Color Solid Mosaic:
 
-![transistor color block 20](https://i.imgur.com/VoKX14T.jpg)
+![transistor color block 50](https://i.imgur.com/VoKX14T.jpg)
+
+![minecraft house color block 25](https://i.imgur.com/SElbzjS.jpg)
 
 ### Black and White Solid Mosaic:
 
 ![Transistor BW](https://i.imgur.com/9HWkW0I.jpg)
 
 ![Minecraft BW Block 20](https://i.imgur.com/79d5UGc.jpg)
+
+### Color Image Mosaic:
+
+### Black and White Image Mosaic:
