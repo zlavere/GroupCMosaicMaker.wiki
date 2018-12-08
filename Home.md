@@ -21,4 +21,4 @@ https://courses.cs.westga.edu/pluginfile.php/86536/mod_assign/intro/Assignment5.
 
 ![Transistor BW](https://i.imgur.com/9HWkW0I.jpg)
 
-![Minecraft BW Block 20](https://i.imgur.com/qkdDLUv.jpg)
+![Minecraft BW Block 20](https://i.imgur.com/79d5UGc.jpg)
