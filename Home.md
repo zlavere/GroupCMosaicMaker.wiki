@@ -1,1 +1,20 @@
-Welcome to the GroupCMosaicMaker wiki!
+# Introduction
+The Mosaic Maker is a program that allows you to take any JPEG, PNG, BMP image and create a solid or picture mosaic. Each image that is made into a mosaic is deconstructed into a set of cells that are then swapped for either the average color of the cell or the palette image that best matches the average color.
+
+Some notable feature of our Mosaic Maker is:
+
+* The ability to select a range of block sizes from 5-50 square pixels large.
+* The ability to convert a completed mosaic into a black and white image.
+* The ability to display the loaded folder of images that make up the image palette.
+
+## Requirements
+https://courses.cs.westga.edu/pluginfile.php/86536/mod_assign/intro/Assignment5.pdf
+
+## Our Contributions
+
+
+### Example Mosaics
+
+//Two images for each type
+
+
