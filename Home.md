@@ -13,8 +13,12 @@ https://courses.cs.westga.edu/pluginfile.php/86536/mod_assign/intro/Assignment5.
 ## Our Contributions
 
 
-### Example Mosaics
+## Example Mosaics
 
 //Two images for each type
 
+### Black and White Solid Mosaic:
 
+![](https://imgur.com/9HWkW0I)
+
+![](https://imgur.com/i7ihk24)
