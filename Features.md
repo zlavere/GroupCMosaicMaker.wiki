@@ -31,12 +31,12 @@
 * Unimplemented
 
 ## Black and White of Mosaic
-*Complete, no known issues.
+* Complete, no known issues.
 
 # Part 3
 ## Display Palette as thumbnail
-*Complete, no known issues.
-*Takes a bit of time to load - 1 minute for 500, 50x50 images.
+* Complete, no known issues.
+* Takes a bit of time to load - 1 minute for 500, 50x50 images.
 
 ## Image once used once until all images are used
 * Unimplemented
